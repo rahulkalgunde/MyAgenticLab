@@ -13,7 +13,7 @@ import asyncio
 set_default_openai_client(
     AsyncOpenAI(
         base_url="http://localhost:11434/v1",  # Ollama REST endpoint
-        api_key="ollama",  # Dummy key (Ollama ignores it)
+        api_key="ollama",  # pragma: allowlist secret  # Dummy key (Ollama ignores it)
     )
 )
 
