@@ -3,7 +3,7 @@ Agent 11: MCP Servers — Model Context Protocol integration
 Concept: Connect agents to external tools/services via MCP (Model Context Protocol)
 """
 
-from agents import Agent, Runner, set_default_openai_client, HostedMCPTool
+from agents import Agent, Runner, set_default_openai_client, set_tracing_disabled, HostedMCPTool
 from openai import AsyncOpenAI
 import asyncio, os
 
@@ -26,6 +26,7 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # MCP (MODEL CONTEXT PROTOCOL)

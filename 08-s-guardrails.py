@@ -5,7 +5,7 @@ Guardrails help ensure the agent behaves safely and produces valid output.
 """
 
 from agents import Agent, function_tool, Runner, InputGuardrail, OutputGuardrail
-from agents import set_default_openai_client
+from agents import set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio
 
@@ -16,6 +16,7 @@ set_default_openai_client(
         api_key="ollama",  # pragma: allowlist secret
     )
 )
+set_tracing_disabled(True)
 
 # ─── A simple tool ───
 @function_tool(name_override="echo", description_override="Echo input back")

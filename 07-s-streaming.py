@@ -5,7 +5,7 @@ This example shows how to get agent output (streaming vs regular).
 """
 
 from agents import Agent, function_tool, Runner
-from agents import set_default_openai_client
+from agents import set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio
 
@@ -16,6 +16,7 @@ set_default_openai_client(
         api_key="ollama",  # pragma: allowlist secret
     )
 )
+set_tracing_disabled(True)
 
 # ─── Define tools ───
 @function_tool(name_override="get_fact", description_override="Get a random fact")

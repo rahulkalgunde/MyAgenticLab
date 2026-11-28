@@ -37,6 +37,9 @@ Thumbs.db
 # Local tooling
 .opencode/
 
+# Private/local-only (notes, research, sessions) - do not publish
+private/
+
 # Logs / temp
 *.log
 tmp/

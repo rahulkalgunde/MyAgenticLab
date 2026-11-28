@@ -26,6 +26,9 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+# Tracing disabled for OpenRouter setup (no OpenAI tracing key configured).
+# To enable tracing for OpenAI: remove this line and configure tracing.
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # TRACING DEMONSTRATION

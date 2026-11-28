@@ -3,7 +3,7 @@ Agent 10: Custom Tools — Extending agent with your own functions
 Concept: Function tools can read files, call APIs, process data — anything Python can do
 """
 
-from agents import Agent, function_tool, Runner, set_default_openai_client, ToolContext
+from agents import Agent, function_tool, Runner, set_default_openai_client, set_tracing_disabled, ToolContext
 from openai import AsyncOpenAI
 import asyncio, os
 from datetime import datetime
@@ -27,6 +27,7 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # CUSTOM TOOLS — Anything Python can do

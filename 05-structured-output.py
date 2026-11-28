@@ -3,7 +3,7 @@ Agent 5: Structured Output — Using output_type with Pydantic
 Concept: Agent returns typed, validated data instead of plain text
 """
 from agents import Agent, Runner
-from agents import set_default_openai_client
+from agents import set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio, os
 try:
@@ -21,6 +21,7 @@ set_default_openai_client(AsyncOpenAI(
     api_key=OPENROUTER_API_KEY,
     default_headers={"HTTP-Referer":"https://github.com/rahul/MyAgenticLab","X-OpenRouter-Title":"MyAgenticLab"},
 ))
+set_tracing_disabled(True)
 
 # Define a structured output model using Pydantic
 from pydantic import BaseModel

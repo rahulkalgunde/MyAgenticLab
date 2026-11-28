@@ -3,7 +3,7 @@ Agent 9: Memory — Conversation state across turns
 Concept: Agents maintain session context; save/load with session files
 """
 
-from agents import Agent, Runner, set_default_openai_client
+from agents import Agent, Runner, set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio, os
 from datetime import datetime
@@ -27,6 +27,7 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # MEMORY / SESSIONS

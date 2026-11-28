@@ -25,8 +25,8 @@ This repo contains small, focused teaching agents that demonstrate core agent co
 Supporting docs:
 - `step01_first_agent_explaination.md` — beginner walkthrough of step 01 (Python vs SDK vs agentic concepts)
 - `02-multi-tool.md` — walkthrough of multi-tool agent
-- `OPENCODE_FREE_MODELS.md` — OpenCode free-model research notes (for OpenCode CLI use)
-- `sessions/` — learning session notes
+- Additional `*.md` files alongside agent scripts provide beginner-friendly explanations (Python vs SDK vs agentic concepts)
+- `private/` (local only, gitignored) — personal notes, research, and session logs
 
 ## Tech stack
 
@@ -96,10 +96,10 @@ MyAgenticLab/
 ├── 13-sandbox.py                  # Sandbox concepts
 ├── 14-multi-agent-manager.py      # Orchestrator/manager pattern
 ├── 15-evaluation.py               # Tracing/evaluation
-├── sessions/                      # Session notes
 ├── step01_first_agent_explaination.md
 ├── 02-multi-tool.md
-├── OPENCODE_FREE_MODELS.md
+├── ... (agent explanation .md files)
+├── private/                       # Local-only notes/research/sessions (gitignored)
 ├── requirements.txt
 ├── .env                           # Local secrets (gitignored)
 └── README.md

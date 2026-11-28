@@ -130,7 +130,7 @@ async def main():
     print("=" * 60)
     print("OpenRouter Agent Tutorial — Agent 1: Simple Hello Agent")
     print("=" * 60)
-    result = await Runner.run(agent_hello, "Say hello to Alice")
+    result = await Runner.run(agent_hello, "Say hello to Rahul")
     print(f"\nAgent response:\n{result.final_output}")
 ```
 **Python parts:** `async def` defines a coroutine; `print` is a built-in; `await` pauses until the operation completes; f-strings format output.

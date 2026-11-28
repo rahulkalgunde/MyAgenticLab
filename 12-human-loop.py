@@ -3,7 +3,7 @@ Agent 12: Human-in-the-Loop — Approval Gates
 Concept: Agents pause and ask for human approval before sensitive actions
 """
 
-from agents import Agent, Runner, function_tool, set_default_openai_client
+from agents import Agent, Runner, function_tool, set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio, os
 
@@ -26,6 +26,7 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # APPROVAL-GATED TOOL

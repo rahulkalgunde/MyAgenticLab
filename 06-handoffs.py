@@ -2,7 +2,7 @@
 Agent 6: Multi-Agent Handoffs — Orchestrating specialized agents
 Concept: One agent delegates to another based on the task
 """
-from agents import Agent, Runner, set_default_openai_client
+from agents import Agent, Runner, set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio, os
 try:
@@ -20,6 +20,7 @@ set_default_openai_client(AsyncOpenAI(
     api_key=OPENROUTER_API_KEY,
     default_headers={"HTTP-Referer":"https://github.com/rahul/MyAgenticLab","X-OpenRouter-Title":"MyAgenticLab"},
 ))
+set_tracing_disabled(True)
 
 # ─── Specialized agents ───
 

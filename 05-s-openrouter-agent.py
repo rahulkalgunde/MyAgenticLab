@@ -10,7 +10,7 @@ Uses the correct OpenAI Agents SDK approach per OpenRouter docs:
 """
 
 from agents import Agent, function_tool, Runner
-from agents import set_default_openai_client
+from agents import set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio
 import os
@@ -40,6 +40,7 @@ set_default_openai_client(
         },
     )
 )
+set_tracing_disabled(True)
 
 # ─── Tool 1 ───
 @function_tool(name_override="get_weather", description_override="Get weather for a city.")

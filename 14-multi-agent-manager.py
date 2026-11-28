@@ -3,7 +3,7 @@ Agent 14: Multi-Agent Orchestration — Manager Pattern
 Concept: One orchestrator agent coordinates specialized sub-agents
 """
 
-from agents import Agent, Runner, set_default_openai_client
+from agents import Agent, Runner, set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio, os
 
@@ -26,6 +26,7 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # SPECIALIZED SUB-AGENTS

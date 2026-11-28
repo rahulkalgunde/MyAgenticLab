@@ -3,7 +3,7 @@ Agent 13: Sandbox Workspace — Isolated Agent Environment
 Concept: Agents run inside isolated workspaces with limited access
 """
 
-from agents import Agent, Runner, function_tool, set_default_openai_client
+from agents import Agent, Runner, function_tool, set_default_openai_client, set_tracing_disabled
 from openai import AsyncOpenAI
 import asyncio, os
 
@@ -26,6 +26,7 @@ set_default_openai_client(AsyncOpenAI(
         "X-OpenRouter-Title": "MyAgenticLab"
     },
 ))
+set_tracing_disabled(True)
 
 # ════════════════════════════════════════════════════════════════════════
 # SANDBOX-AWARE TOOLS
